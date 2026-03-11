@@ -1,0 +1,71 @@
+{
+  "FileName": "DSC00570.JPG",
+  "Date": "2025-02-26",
+  "Time": "22:19:18",
+
+  "GPSLatitude": 40.30108889,
+  "GPSLongitude": 44.42903611,
+  "GPSAltitude": 1944.0,
+  "AbsoluteAltitude": 1944.0,
+
+  "FlightRollDegree": 0.0,
+  "FlightPitchDegree": -14.72,
+  "FlightYawDegree": 88.15,
+
+  "GimbalPitchDegree": -45.0,
+  "GimbalRollDegree": 0.0,
+  "GimbalYawDegree": 0.0,
+  "GimbalMode": "Follow Yaw",
+
+  "GPSStatus": "P-GPS",
+  "HomePointStatus": "Dynamic Home Point Open",
+
+  "DroneModel": "DJI Mini 3 Pro",
+  "AppVersion": "1.9.9",
+  "AppName": "DJI Fly",
+
+  "BatteryLevel": 82,
+  "BatteryTemperature": 16.4,
+
+  "WindSpeed": 7.89,
+  "WindDirection": 135,
+  "WindCondition": "Calm",
+
+  "FlightMode": "Go Home",
+  "FlightState": "Idle",
+
+  "RCMode": "Smart",
+  "ControllerType": "RC",
+
+  "PhotoWidth": 1024,
+  "PhotoHeight": 1684,
+
+  "SpeedX": 3.956,
+  "SpeedY": 3.934,
+  "SpeedZ": 0.025,
+
+  "MaxAltitude": 4241.1,
+  "HomeDistance": 1640.4,
+
+  "SerialNumberAircraft": "1581F4XFC2259006",
+  "SerialNumberCamera": "53HFK9F0M6076L",
+  "SerialNumberBattery": "5HAZK670016L83",
+  "SerialNumberRC": "5LRPKBQCA209D7",
+
+  "UUID": "A778C641-6624-1953-D42C-E133A1820DD7",
+  "UserComment": "Pitch=-14.72 Roll=0.0 Yaw=88.15 GimbalPitch=-45",
+
+  "HUD": {
+    "FOV_Deg": 57.2,
+    "Tag": {
+      "LatDMS": "40°18'03.92\"N",
+      "LonDMS": "44°25'44.53\"E",
+      "AltM": 1944.0
+    },
+    "Acft": {
+      "LatDMS": "40°18'03.92\"N",
+      "LonDMS": "44°25'44.53\"E",
+      "AltM": 1944.0
+    }
+  }
+}
